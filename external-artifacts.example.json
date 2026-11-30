@@ -1,0 +1,25 @@
+{
+  "artifacts": [
+    {
+      "groupId": "com.example",
+      "artifactId": "my-library",
+      "version": "1.0.0",
+      "packaging": "jar",
+      "url": "https://github.com/owner/repo/releases/download/v1.0.0/my-library-1.0.0.jar",
+      "sourcesUrl": "https://github.com/owner/repo/releases/download/v1.0.0/my-library-1.0.0-sources.jar",
+      "javadocUrl": "https://github.com/owner/repo/releases/download/v1.0.0/my-library-1.0.0-javadoc.jar",
+      "projectUrl": "https://github.com/owner/repo",
+      "name": "My Library",
+      "description": "GitHub Releases에서 자동으로 미러링되는 예시 라이브러리",
+      "dependencies": [
+        {
+          "groupId": "org.slf4j",
+          "artifactId": "slf4j-api",
+          "version": "2.0.16",
+          "scope": "compile"
+        }
+      ]
+    }
+  ]
+}
+
