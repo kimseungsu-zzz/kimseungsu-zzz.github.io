@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ksszzz",
+    "module": "GradleRIO",
+    "version": "2026.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.1"
+          }
+        },
+        {
+          "group": "edu.wpi.first",
+          "module": "native-utils",
+          "version": {
+            "requires": "2026.0.1"
+          }
+        },
+        {
+          "group": "de.undercouch",
+          "module": "gradle-download-task",
+          "version": {
+            "requires": "5.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "GradleRIO-2026.2.1.jar",
+          "url": "GradleRIO-2026.2.1.jar",
+          "size": 172893,
+          "sha512": "5f41a6416995726bb277448e135c119996f5f0ab49ceb07dc193315863f2217ce3da7d49fca1b7ec91055e43f4f99f8f6cd39d0cca3f31bed3fd40162ef8feb5",
+          "sha256": "16051a25b377dcc1370d03a38383166048f197abe36cbb8b1b38ff3d81a8afad",
+          "sha1": "3e975e86e3ed4fa93a1bdfbb5109a0ecf9a9fe81",
+          "md5": "e28e5f74074c6e61b1d9f4b240d1b482"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.13.1"
+          }
+        },
+        {
+          "group": "edu.wpi.first",
+          "module": "native-utils",
+          "version": {
+            "requires": "2026.0.1"
+          }
+        },
+        {
+          "group": "de.undercouch",
+          "module": "gradle-download-task",
+          "version": {
+            "requires": "5.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "GradleRIO-2026.2.1.jar",
+          "url": "GradleRIO-2026.2.1.jar",
+          "size": 172893,
+          "sha512": "5f41a6416995726bb277448e135c119996f5f0ab49ceb07dc193315863f2217ce3da7d49fca1b7ec91055e43f4f99f8f6cd39d0cca3f31bed3fd40162ef8feb5",
+          "sha256": "16051a25b377dcc1370d03a38383166048f197abe36cbb8b1b38ff3d81a8afad",
+          "sha1": "3e975e86e3ed4fa93a1bdfbb5109a0ecf9a9fe81",
+          "md5": "e28e5f74074c6e61b1d9f4b240d1b482"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "GradleRIO-2026.2.1-javadoc.jar",
+          "url": "GradleRIO-2026.2.1-javadoc.jar",
+          "size": 362525,
+          "sha512": "f02eb48262821129fdb803fa9cfaaf16d7dd5f1536ae1fbe98f69fe6f4a18b067ce9d319a6ca5f51d2a0cc220fe5a247648ea762fffd64ec29debe8a0ddeec52",
+          "sha256": "c8ac1322a8b3da4dd63089c53e47bf6c6f9a4fbe7d9f8332205d84e4d868aeeb",
+          "sha1": "67a7f91322ea8066488be1155af3461fc493d717",
+          "md5": "7ce71695ca8a6517a7364e18206da04b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "GradleRIO-2026.2.1-sources.jar",
+          "url": "GradleRIO-2026.2.1-sources.jar",
+          "size": 71383,
+          "sha512": "00482c97b4b13be9870dcb3c802144dac622375e226912e047492525789895558ab3d4dd3eb6d4e686a6cdf4ce27cc89f5ca543bb9d525280f1b938e4f5da29f",
+          "sha256": "3ebd3504ec7f0d119a327138ce2b35d75c156a6a56810d77a54e8d649c9a3c4e",
+          "sha1": "17e3446608b9cde0ffe8c5514cfcddab9f7bcac3",
+          "md5": "90f415a97d5852e1f26ebefa03378ca7"
+        }
+      ]
+    }
+  ]
+}
