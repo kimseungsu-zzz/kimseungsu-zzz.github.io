@@ -50,11 +50,11 @@
         {
           "name": "GradleRIO-2026.2.1.jar",
           "url": "GradleRIO-2026.2.1.jar",
-          "size": 173948,
-          "sha512": "0e275902b8505869a52953909d75f993dd851d3177d884cb21700b954f77a997f2125420fef397178eae574091bf56135ff65b62fc8a13d8a90a956177dfba43",
-          "sha256": "b5e321e27bf06e8bdafd6e58ed421520fbd767b0a4b12eb453468cd1c3d16d85",
-          "sha1": "fbd4d45d68aea41a4ea84600f017d09c1d435a70",
-          "md5": "4d5ef2cbd13eb0667f54b4b875d3183c"
+          "size": 174112,
+          "sha512": "c29112f4443589f30fc00028cdc0e7bb5193c99d2140bc57da8e4927dfa39bd0ff32050621f536f4e85c076c00692cfd506197c825a05eb2b7f845176f8e5fa1",
+          "sha256": "b1a9ede09f76051db9660df19e1d829c1e3bf224cc23c034b440cebcc372528d",
+          "sha1": "b96bd774cea72238d6f23d7b827d6011d4e6c0f2",
+          "md5": "9bf8ebff6ef284dfa96c6f563ffe53fa"
         }
       ]
     },
@@ -94,11 +94,11 @@
         {
           "name": "GradleRIO-2026.2.1.jar",
           "url": "GradleRIO-2026.2.1.jar",
-          "size": 173948,
-          "sha512": "0e275902b8505869a52953909d75f993dd851d3177d884cb21700b954f77a997f2125420fef397178eae574091bf56135ff65b62fc8a13d8a90a956177dfba43",
-          "sha256": "b5e321e27bf06e8bdafd6e58ed421520fbd767b0a4b12eb453468cd1c3d16d85",
-          "sha1": "fbd4d45d68aea41a4ea84600f017d09c1d435a70",
-          "md5": "4d5ef2cbd13eb0667f54b4b875d3183c"
+          "size": 174112,
+          "sha512": "c29112f4443589f30fc00028cdc0e7bb5193c99d2140bc57da8e4927dfa39bd0ff32050621f536f4e85c076c00692cfd506197c825a05eb2b7f845176f8e5fa1",
+          "sha256": "b1a9ede09f76051db9660df19e1d829c1e3bf224cc23c034b440cebcc372528d",
+          "sha1": "b96bd774cea72238d6f23d7b827d6011d4e6c0f2",
+          "md5": "9bf8ebff6ef284dfa96c6f563ffe53fa"
         }
       ]
     },
@@ -134,11 +134,11 @@
         {
           "name": "GradleRIO-2026.2.1-sources.jar",
           "url": "GradleRIO-2026.2.1-sources.jar",
-          "size": 71872,
-          "sha512": "e8d25dbf1350f527690a7bd86c93a2b8ed1a9bf697454957129f67761ef873c43d4dab12839c14e05c2680ad71bd659ad0097ac556687d1b5bef8afea5f4e031",
-          "sha256": "4227efbcfff96dcd666c0eba536ed65439bf82f2cf37b52dc2a1c7acba21d15d",
-          "sha1": "c560eb2567902650cfd42d3e9a5077dd34bb5b0b",
-          "md5": "cf76d4d4ab964c470b1eb9993fbcbdab"
+          "size": 71984,
+          "sha512": "7b7d14edc88dc681c359d3d0c3e338de5d4375ff1f216d8e98df2a73c52d8e7b3082f209f6fb5eaf53f308aef790cd63067e5ecbf75407e46577fb7b3f7dc994",
+          "sha256": "b56f6b4a6a4ff53123b7cf6a11fb14293617d73cfb154651a68a29398ce32179",
+          "sha1": "32a99d0da87177ea4d24434466ddcc044e247cc3",
+          "md5": "0cf4cfc2dd982e20d899ea5494b32d92"
         }
       ]
     }
