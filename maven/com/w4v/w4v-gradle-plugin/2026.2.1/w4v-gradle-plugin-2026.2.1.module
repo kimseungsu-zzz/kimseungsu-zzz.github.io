@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.w4v",
+    "module": "w4v-gradle-plugin",
+    "version": "2026.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "w4v-gradle-plugin-2026.2.1.jar",
+          "url": "w4v-gradle-plugin-2026.2.1.jar",
+          "size": 4143,
+          "sha512": "206a173cf5f0d123007214c6ad4e8c469ed7aef050a88b79205a1511f2ec53a215084971a3b4e5768612585e8bc7c9fe093689b99a3b13e272088ee68cf131a1",
+          "sha256": "8a1490d54966bd5e44f4456d0afd063af4722da36d474a3aff752b250df26765",
+          "sha1": "5c810f0fe9176499b8d7a366dc7a7d44c41d403f",
+          "md5": "ff848826c3f3c672a528e55747d0e292"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "edu.wpi.first",
+          "module": "GradleRIO",
+          "version": {
+            "requires": "2026.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "w4v-gradle-plugin-2026.2.1.jar",
+          "url": "w4v-gradle-plugin-2026.2.1.jar",
+          "size": 4143,
+          "sha512": "206a173cf5f0d123007214c6ad4e8c469ed7aef050a88b79205a1511f2ec53a215084971a3b4e5768612585e8bc7c9fe093689b99a3b13e272088ee68cf131a1",
+          "sha256": "8a1490d54966bd5e44f4456d0afd063af4722da36d474a3aff752b250df26765",
+          "sha1": "5c810f0fe9176499b8d7a366dc7a7d44c41d403f",
+          "md5": "ff848826c3f3c672a528e55747d0e292"
+        }
+      ]
+    }
+  ]
+}
