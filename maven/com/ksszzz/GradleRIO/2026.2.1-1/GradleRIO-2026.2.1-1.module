@@ -3,7 +3,7 @@
   "component": {
     "group": "com.ksszzz",
     "module": "GradleRIO",
-    "version": "2026.2.1",
+    "version": "2026.2.1-1",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -48,13 +48,13 @@
       ],
       "files": [
         {
-          "name": "GradleRIO-2026.2.1.jar",
-          "url": "GradleRIO-2026.2.1.jar",
+          "name": "GradleRIO-2026.2.1-1.jar",
+          "url": "GradleRIO-2026.2.1-1.jar",
           "size": 174112,
-          "sha512": "c29112f4443589f30fc00028cdc0e7bb5193c99d2140bc57da8e4927dfa39bd0ff32050621f536f4e85c076c00692cfd506197c825a05eb2b7f845176f8e5fa1",
-          "sha256": "b1a9ede09f76051db9660df19e1d829c1e3bf224cc23c034b440cebcc372528d",
-          "sha1": "b96bd774cea72238d6f23d7b827d6011d4e6c0f2",
-          "md5": "9bf8ebff6ef284dfa96c6f563ffe53fa"
+          "sha512": "d37a2fe15c97e81666f39e94b8dbea2b8a4b76cd9e876bfebe5563a17fe132de653834eaa3de425b56d4544887f8dc984d09fea740cdd201fc3f32eb23363f38",
+          "sha256": "907abc758e5bb418de82ba2e9e06afa51a0521b71d2975893e2181fa9a0ef102",
+          "sha1": "80b91e9a31ed46aba69a1658773de5614a45d30b",
+          "md5": "46c43c55117886fa6774d697e390605c"
         }
       ]
     },
@@ -92,13 +92,13 @@
       ],
       "files": [
         {
-          "name": "GradleRIO-2026.2.1.jar",
-          "url": "GradleRIO-2026.2.1.jar",
+          "name": "GradleRIO-2026.2.1-1.jar",
+          "url": "GradleRIO-2026.2.1-1.jar",
           "size": 174112,
-          "sha512": "c29112f4443589f30fc00028cdc0e7bb5193c99d2140bc57da8e4927dfa39bd0ff32050621f536f4e85c076c00692cfd506197c825a05eb2b7f845176f8e5fa1",
-          "sha256": "b1a9ede09f76051db9660df19e1d829c1e3bf224cc23c034b440cebcc372528d",
-          "sha1": "b96bd774cea72238d6f23d7b827d6011d4e6c0f2",
-          "md5": "9bf8ebff6ef284dfa96c6f563ffe53fa"
+          "sha512": "d37a2fe15c97e81666f39e94b8dbea2b8a4b76cd9e876bfebe5563a17fe132de653834eaa3de425b56d4544887f8dc984d09fea740cdd201fc3f32eb23363f38",
+          "sha256": "907abc758e5bb418de82ba2e9e06afa51a0521b71d2975893e2181fa9a0ef102",
+          "sha1": "80b91e9a31ed46aba69a1658773de5614a45d30b",
+          "md5": "46c43c55117886fa6774d697e390605c"
         }
       ]
     },
@@ -112,13 +112,13 @@
       },
       "files": [
         {
-          "name": "GradleRIO-2026.2.1-javadoc.jar",
-          "url": "GradleRIO-2026.2.1-javadoc.jar",
-          "size": 362525,
-          "sha512": "f02eb48262821129fdb803fa9cfaaf16d7dd5f1536ae1fbe98f69fe6f4a18b067ce9d319a6ca5f51d2a0cc220fe5a247648ea762fffd64ec29debe8a0ddeec52",
-          "sha256": "c8ac1322a8b3da4dd63089c53e47bf6c6f9a4fbe7d9f8332205d84e4d868aeeb",
-          "sha1": "67a7f91322ea8066488be1155af3461fc493d717",
-          "md5": "7ce71695ca8a6517a7364e18206da04b"
+          "name": "GradleRIO-2026.2.1-1-javadoc.jar",
+          "url": "GradleRIO-2026.2.1-1-javadoc.jar",
+          "size": 362703,
+          "sha512": "1babf155e20dda5d99171481f8f1cbf071d7c5c7f5b280cd249b8a2ba1e837c774dd901a46a9c6c2f4dd29eda667cd7d2290097e8f3faf9b3b6379d58f0c1d7d",
+          "sha256": "ea504d19d812c62fe75e858c2c315354f389139c49a0a17f5cc94a329becb679",
+          "sha1": "83821b4b7bed01f9184f34d97b74b2ecb21a1718",
+          "md5": "19c74054d21398b477afe7aedb6e749e"
         }
       ]
     },
@@ -132,13 +132,13 @@
       },
       "files": [
         {
-          "name": "GradleRIO-2026.2.1-sources.jar",
-          "url": "GradleRIO-2026.2.1-sources.jar",
+          "name": "GradleRIO-2026.2.1-1-sources.jar",
+          "url": "GradleRIO-2026.2.1-1-sources.jar",
           "size": 71984,
-          "sha512": "7b7d14edc88dc681c359d3d0c3e338de5d4375ff1f216d8e98df2a73c52d8e7b3082f209f6fb5eaf53f308aef790cd63067e5ecbf75407e46577fb7b3f7dc994",
-          "sha256": "b56f6b4a6a4ff53123b7cf6a11fb14293617d73cfb154651a68a29398ce32179",
-          "sha1": "32a99d0da87177ea4d24434466ddcc044e247cc3",
-          "md5": "0cf4cfc2dd982e20d899ea5494b32d92"
+          "sha512": "1fd71be7647a7d0db52c97b814f284f85c521ec3e9fd4c8b8a97d107612100d95745efa13ebfe261f66ef92c3666ef0a2a2da5fc8a2c022aa7b21d6e58d2812e",
+          "sha256": "74aa89e6660df1838f30186ae934b029cc0d2eca5f5e88a84b1b278a4df6d901",
+          "sha1": "bab14a8d31cae98929521c96b734b4b89d9160ab",
+          "md5": "e38cac8a75ff2e636f230143fde72fde"
         }
       ]
     }

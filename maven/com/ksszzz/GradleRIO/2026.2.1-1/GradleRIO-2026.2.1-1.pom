@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.ksszzz</groupId>
   <artifactId>GradleRIO</artifactId>
-  <version>2026.2.1</version>
+  <version>2026.2.1-1</version>
   <dependencies>
     <dependency>
       <groupId>com.google.code.gson</groupId>
