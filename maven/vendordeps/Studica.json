@@ -1,50 +1,24 @@
 {
   "fileName": "Studica.json",
   "name": "Studica",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "frcYear": "2026",
   "uuid": "7b7f1f9e-3f4c-4e1a-9f6d-6f5d2a1b8c31",
-  "mavenUrls": [
-    "https://kimseungsu-zzz.github.io/maven"
-  ],
+  "mavenUrls": ["https://kimseungsu-zzz.github.io/maven"],
   "jsonUrl": "https://kimseungsu-zzz.github.io/maven/vendordeps/Studica.json",
   "javaDependencies": [
-    {
-      "groupId": "com.studica",
-      "artifactId": "Studica-java",
-      "version": "1.0.0"
-    }
+    {"groupId": "com.studica", "artifactId": "Studica-java", "version": "1.0.1"}
   ],
   "jniDependencies": [
-    {
-      "groupId": "com.studica",
-      "artifactId": "Studica-driver",
-      "version": "1.0.0",
-      "skipInvalidPlatforms": true,
-      "isJar": false,
-      "validPlatforms": ["linuxarm64"]
-    }
+    {"groupId": "com.studica", "artifactId": "Studica-driver", "version": "1.0.1",
+     "skipInvalidPlatforms": true, "isJar": false, "validPlatforms": ["linuxarm64"]}
   ],
   "cppDependencies": [
-    {
-      "groupId": "com.studica",
-      "artifactId": "Studica-cpp",
-      "version": "1.0.0",
-      "libName": "StudicaDriver",
-      "headerClassifier": "headers",
-      "sharedLibrary": true,
-      "skipInvalidPlatforms": true,
-      "binaryPlatforms": ["linuxarm64"]
-    },
-    {
-      "groupId": "com.studica",
-      "artifactId": "Titan-cpp",
-      "version": "1.0.0",
-      "libName": "TitanDriver",
-      "headerClassifier": "headers",
-      "sharedLibrary": true,
-      "skipInvalidPlatforms": true,
-      "binaryPlatforms": ["linuxarm64"]
-    }
+    {"groupId": "com.studica", "artifactId": "Studica-cpp", "version": "1.0.1",
+     "libName": "StudicaDriver", "headerClassifier": "headers", "sharedLibrary": true,
+     "skipInvalidPlatforms": true, "binaryPlatforms": ["linuxarm64"]},
+    {"groupId": "com.studica", "artifactId": "Titan-cpp", "version": "1.0.1",
+     "libName": "TitanDriver", "headerClassifier": "headers", "sharedLibrary": true,
+     "skipInvalidPlatforms": true, "binaryPlatforms": ["linuxarm64"]}
   ]
 }
